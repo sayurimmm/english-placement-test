@@ -1,0 +1,23 @@
+{
+  "agreement": {"name": "Concordância com o sujeito", "advice": "Antes de escolher o verbo, ache o sujeito e troque por he, she, it ou they. Treine frases curtas com cada um."},
+  "tense": {"name": "Tempo verbal", "advice": "Procure na frase a pista de tempo (yesterday, since, by the time). Anote qual tempo cada pista pede."},
+  "verb_form": {"name": "Forma da palavra", "advice": "Estude as três formas dos verbos irregulares e as terminações -ing e -ed. Leia a frase inteira em voz alta depois de completar."},
+  "word_order": {"name": "Ordem das palavras", "advice": "Compare a frase normal com a invertida, lado a lado, e reescreva cinco exemplos de cada tipo."},
+  "structure": {"name": "Estrutura da frase", "advice": "Aprenda a estrutura como um bloco (if + passado, no sooner... than) e crie frases suas com ela."},
+  "quantity": {"name": "Quantidade e comparação", "advice": "Revise some, any, much e many, e as formas -er, -est e more. Descreva objetos da sua casa usando essas palavras."},
+  "modal": {"name": "Certeza e possibilidade", "advice": "Organize can’t, must, might e should pelo grau de certeza e use cada um em uma situação real."},
+  "meaning": {"name": "Significado da palavra", "advice": "Você reconhece o tema, mas troca a palavra. Estude vocabulário em grupos, com uma frase de exemplo para cada item."},
+  "context": {"name": "Pistas da frase", "advice": "Antes de responder, leia a frase toda e pense que tipo de palavra falta: verbo, objeto, lugar?"},
+  "collocation": {"name": "Palavras que andam juntas", "advice": "Anote a combinação inteira (make a decision, take effect) e não só a palavra solta."},
+  "phrasal": {"name": "Preposições e phrasal verbs", "advice": "Aprenda o verbo junto com a preposição, sempre em uma frase. Escolha poucos por semana e reutilize."},
+  "lookalike": {"name": "Palavras que se confundem", "advice": "Monte pares das palavras que você troca (lend e borrow, recipe e medicine) e escreva uma frase para cada uma."},
+  "spelling": {"name": "Ortografia", "advice": "Você sabe a palavra, mas errou a escrita. Copie a forma certa e escreva de novo no dia seguinte, sem olhar."},
+  "detail": {"name": "Troca de detalhes", "advice": "Você achou a informação, mas de outra pessoa, hora ou lugar. Volte ao texto e confirme a quem cada detalhe pertence."},
+  "sound": {"name": "Sons parecidos", "advice": "Treine pares como fifteen e fifty ouvindo e repetindo. Preste atenção na sílaba mais forte."},
+  "loose_word": {"name": "Palavra solta do texto", "advice": "Repetir uma palavra do texto não torna a alternativa certa. Procure a frase que prova a resposta."},
+  "partial": {"name": "Entendeu só uma parte", "advice": "Você captou uma parte da ideia. Leia ou ouça até o fim e repare em but, yet, still e now, que mudam o rumo."},
+  "overread": {"name": "Conclusão exagerada", "advice": "Desconfie de alternativas com all, every e only. Pergunte se o texto diz tudo isso ou menos."},
+  "opposite": {"name": "Entendeu o contrário", "advice": "Marque as negações e os contrastes (not, rather than, less... than) antes de responder."},
+  "invented": {"name": "Informação que não foi dita", "advice": "Aponte a frase que sustenta a resposta. Se não achar, a alternativa veio da sua imaginação ou de um chute."},
+  "tone": {"name": "Tom e ironia", "advice": "Pergunte se a pessoa fala sério. Elogio exagerado junto de um fato ruim costuma ser ironia."}
+}

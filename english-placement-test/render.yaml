@@ -1,0 +1,19 @@
+# Configuração do Render (render.com). Em "New > Blueprint", ele lê este arquivo.
+services:
+  - type: web
+    name: teste-de-ingles
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+
+    # Para o público: troque "plan: free" por "plan: starter" e tire o # das linhas
+    # abaixo. O site deixa de hibernar e os testes em andamento ficam em disco.
+    # envVars:
+    #   - key: DATA_DIR
+    #     value: /var/data
+    # disk:
+    #   name: dados
+    #   mountPath: /var/data
+    #   sizeGB: 1

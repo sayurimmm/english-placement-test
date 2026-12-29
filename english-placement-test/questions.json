@@ -1,0 +1,1771 @@
+[
+  {
+    "id": "a1-gra-1",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Verbo “to be” no presente",
+    "prompt": "She ___ a student at my school.",
+    "options": [
+      {"text": "is", "score": 100},
+      {"text": "are", "score": 70, "error": "agreement"},
+      {"text": "am", "score": 50, "error": "agreement"},
+      {"text": "be", "score": 30, "error": "verb_form"}
+    ],
+    "answer": "is",
+    "explanation": "Com he, she e it, o verbo “to be” no presente é “is”."
+  },
+  {
+    "id": "a1-gra-2",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Verbo “to be” no presente",
+    "prompt": "I ___ from Brazil.",
+    "hint": "Use o verbo “to be”.",
+    "answer": "am",
+    "accepted_answers": [
+      "’m",
+      "i am",
+      "i’m"
+    ],
+    "partial_answers": [
+      {"text": "is", "score": 60, "error": "agreement"},
+      {"text": "are", "score": 50, "error": "agreement"},
+      {"text": "be", "score": 40, "error": "verb_form"}
+    ],
+    "explanation": "Com “I”, o verbo “to be” no presente é “am”: “I am from Brazil”."
+  },
+  {
+    "id": "a1-gra-3",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "“There is” e “there are”",
+    "prompt": "There ___ two books on the table.",
+    "options": [
+      {"text": "are", "score": 100},
+      {"text": "is", "score": 70, "error": "agreement"},
+      {"text": "am", "score": 30, "error": "agreement"},
+      {"text": "be", "score": 20, "error": "verb_form"}
+    ],
+    "answer": "are",
+    "explanation": "“Two books” é plural, então usamos “there are”."
+  },
+  {
+    "id": "a1-gra-4",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "“Do” e “does” na negativa",
+    "prompt": "He ___ not like fish.",
+    "hint": "Use “do” ou “does”.",
+    "answer": "does",
+    "partial_answers": [
+      {"text": "do", "score": 70, "error": "agreement"},
+      {"text": "did", "score": 50, "error": "tense"},
+      {"text": "is", "score": 30, "error": "structure"}
+    ],
+    "explanation": "Com he, she e it, a negativa no presente usa “does not”."
+  },
+  {
+    "id": "a1-voc-1",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Família",
+    "prompt": "My mother’s mother is my ___.",
+    "options": [
+      {"text": "grandmother", "score": 100},
+      {"text": "aunt", "score": 50, "error": "meaning"},
+      {"text": "sister", "score": 30, "error": "meaning"},
+      {"text": "daughter", "score": 20, "error": "meaning"}
+    ],
+    "answer": "grandmother",
+    "explanation": "“Grandmother” é avó: a mãe da mãe ou do pai."
+  },
+  {
+    "id": "a1-voc-2",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Comida e bebida",
+    "prompt": "I’m thirsty. Can I have a glass of ___, please?",
+    "options": [
+      {"text": "water", "score": 100},
+      {"text": "bread", "score": 20, "error": "context"},
+      {"text": "rice", "score": 20, "error": "context"},
+      {"text": "cheese", "score": 20, "error": "context"}
+    ],
+    "answer": "water",
+    "explanation": "“Thirsty” é com sede, e “a glass of” é um copo de. Só “water” é bebida."
+  },
+  {
+    "id": "a1-voc-3",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Dias da semana",
+    "prompt": "The day after Monday is ___.",
+    "options": [
+      {"text": "Tuesday", "score": 100},
+      {"text": "Thursday", "score": 60, "error": "lookalike"},
+      {"text": "Sunday", "score": 40, "error": "meaning"},
+      {"text": "Friday", "score": 20, "error": "meaning"}
+    ],
+    "answer": "Tuesday",
+    "explanation": "Depois de segunda (Monday) vem terça (Tuesday). “Thursday” é quinta."
+  },
+  {
+    "id": "a1-voc-4",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Partes da casa",
+    "prompt": "I sleep in my ___.",
+    "options": [
+      {"text": "bedroom", "score": 100},
+      {"text": "kitchen", "score": 30, "error": "meaning"},
+      {"text": "bathroom", "score": 50, "error": "lookalike"},
+      {"text": "garage", "score": 20, "error": "meaning"}
+    ],
+    "answer": "bedroom",
+    "explanation": "“Bedroom” é quarto, onde se dorme."
+  },
+  {
+    "id": "a1-rea-1",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Rotina e dias da semana",
+    "passage": "Hi! My name is Tom. I live in Leeds with my wife and two children. I work in a supermarket from Monday to Friday. On Saturdays, I play football with my son.",
+    "prompt": "What does Tom do on Saturdays?",
+    "options": [
+      {"text": "He plays football.", "score": 100},
+      {"text": "He works in a supermarket.", "score": 50, "error": "detail"},
+      {"text": "He travels to Leeds.", "score": 20, "error": "loose_word"},
+      {"text": "He goes shopping with his wife.", "score": 20, "error": "invented"}
+    ],
+    "answer": "He plays football.",
+    "explanation": "O texto diz “On Saturdays, I play football with my son”. No supermercado, ele trabalha só de segunda a sexta."
+  },
+  {
+    "id": "a1-rea-2",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Lugares na cidade",
+    "passage": "The library is next to the bank on Green Street. It opens at ten in the morning and closes at six in the evening. It is closed on Sundays.",
+    "prompt": "Where is the library?",
+    "options": [
+      {"text": "Next to the bank", "score": 100},
+      {"text": "Inside the bank", "score": 60, "error": "partial"},
+      {"text": "Near a school", "score": 10, "error": "invented"},
+      {"text": "Opposite a park", "score": 10, "error": "invented"}
+    ],
+    "answer": "Next to the bank",
+    "explanation": "“Next to the bank” significa ao lado do banco."
+  },
+  {
+    "id": "a1-rea-3",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Cartões e mensagens curtas",
+    "passage": "Dear Ana, I am in London with my parents. It is cold, but the city is beautiful. Today we are at a big museum. Tomorrow we go home by train. Love, Lucy",
+    "prompt": "Who is Lucy with?",
+    "options": [
+      {"text": "Her parents", "score": 100},
+      {"text": "Her brother", "score": 40, "error": "meaning"},
+      {"text": "Her friends", "score": 30, "error": "invented"},
+      {"text": "Her teacher", "score": 10, "error": "invented"}
+    ],
+    "answer": "Her parents",
+    "explanation": "Lucy escreve “I am in London with my parents”. “Parents” são os pais."
+  },
+  {
+    "id": "a1-rea-4",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Meios de transporte",
+    "passage": "Maria gets up at seven. She has coffee and bread for breakfast. She goes to work by bus because her car is old. She comes home at five.",
+    "prompt": "How does Maria go to work?",
+    "options": [
+      {"text": "By bus", "score": 100},
+      {"text": "By car", "score": 50, "error": "loose_word"},
+      {"text": "By train", "score": 10, "error": "invented"},
+      {"text": "On foot", "score": 10, "error": "invented"}
+    ],
+    "answer": "By bus",
+    "explanation": "“She goes to work by bus”. O carro aparece no texto só porque está velho."
+  },
+  {
+    "id": "a1-aud-1",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Horas e números",
+    "passage": "Hello, Anna. The English class starts at nine o’clock on Monday. It is in room five. Please bring a pen and a notebook.",
+    "prompt": "What time does the class start?",
+    "options": [
+      {"text": "At 5:00", "score": 40, "error": "detail"},
+      {"text": "At 9:00", "score": 100},
+      {"text": "At 9:30", "score": 60, "error": "sound"},
+      {"text": "At 10:00", "score": 20, "error": "invented"}
+    ],
+    "answer": "At 9:00",
+    "explanation": "O áudio diz “starts at nine o’clock”. O número cinco é o da sala (“room five”)."
+  },
+  {
+    "id": "a1-aud-2",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Pedidos em cafés",
+    "passage": "Good morning. Can I have two coffees and one orange juice, please? And a cheese sandwich for my son.",
+    "prompt": "How many coffees does the customer want?",
+    "options": [
+      {"text": "Two", "score": 100},
+      {"text": "One", "score": 50, "error": "detail"},
+      {"text": "Three", "score": 40, "error": "detail"},
+      {"text": "Four", "score": 10, "error": "invented"}
+    ],
+    "answer": "Two",
+    "explanation": "O pedido é “two coffees and one orange juice”."
+  },
+  {
+    "id": "a1-aud-3",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Família e profissões",
+    "passage": "My name is Peter. I have one brother and two sisters. My brother is a doctor. My sisters are students.",
+    "prompt": "What is the brother’s job?",
+    "options": [
+      {"text": "He is a doctor.", "score": 100},
+      {"text": "He is a student.", "score": 50, "error": "detail"},
+      {"text": "He is a teacher.", "score": 10, "error": "invented"},
+      {"text": "He is a driver.", "score": 10, "error": "invented"}
+    ],
+    "answer": "He is a doctor.",
+    "explanation": "“My brother is a doctor”. As irmãs é que são estudantes."
+  },
+  {
+    "id": "a1-aud-4",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "A1",
+    "difficulty": 1,
+    "topic": "Preços e números",
+    "passage": "The shoes are thirty dollars. The hat is fifteen dollars. The bag is fifty dollars.",
+    "prompt": "How much is the hat?",
+    "options": [
+      {"text": "$15", "score": 100},
+      {"text": "$50", "score": 60, "error": "sound"},
+      {"text": "$30", "score": 40, "error": "detail"},
+      {"text": "$13", "score": 40, "error": "sound"}
+    ],
+    "answer": "$15",
+    "explanation": "“The hat is fifteen dollars”. Atenção à diferença de som entre “fifteen” (15) e “fifty” (50)."
+  },
+  {
+    "id": "a2-gra-1",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Past simple",
+    "prompt": "We ___ to the beach last weekend.",
+    "options": [
+      {"text": "went", "score": 100},
+      {"text": "go", "score": 40, "error": "tense"},
+      {"text": "have gone", "score": 70, "error": "tense"},
+      {"text": "going", "score": 20, "error": "verb_form"}
+    ],
+    "answer": "went",
+    "explanation": "“Last weekend” é um momento encerrado no passado, então usamos o past simple: go → went."
+  },
+  {
+    "id": "a2-gra-2",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Comparativos",
+    "prompt": "My sister is ___ than me.",
+    "options": [
+      {"text": "taller", "score": 100},
+      {"text": "tall", "score": 30, "error": "quantity"},
+      {"text": "tallest", "score": 50, "error": "quantity"},
+      {"text": "more tall", "score": 70, "error": "quantity"}
+    ],
+    "answer": "taller",
+    "explanation": "Adjetivos curtos formam o comparativo com -er: tall, taller."
+  },
+  {
+    "id": "a2-gra-3",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "“Some” e “any”",
+    "prompt": "There isn’t ___ milk in the fridge.",
+    "options": [
+      {"text": "any", "score": 100},
+      {"text": "some", "score": 70, "error": "quantity"},
+      {"text": "many", "score": 40, "error": "quantity"},
+      {"text": "a", "score": 30, "error": "quantity"}
+    ],
+    "answer": "any",
+    "explanation": "Em frases negativas usamos “any”. “Many” só vai com coisas que se contam."
+  },
+  {
+    "id": "a2-gra-4",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Verbos irregulares no passado",
+    "prompt": "I was cooking dinner when the phone ___.",
+    "hint": "Use o verbo “ring”.",
+    "answer": "rang",
+    "partial_answers": [
+      {"text": "rung", "score": 70, "error": "verb_form"},
+      {"text": "ringed", "score": 60, "error": "verb_form"},
+      {"text": "was ringing", "score": 60, "error": "tense"},
+      {"text": "ring", "score": 40, "error": "tense"},
+      {"text": "rings", "score": 30, "error": "tense"}
+    ],
+    "explanation": "O passado de “ring” é “rang”. O telefone tocou no meio de outra ação."
+  },
+  {
+    "id": "a2-voc-1",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Clima e objetos do dia a dia",
+    "prompt": "It was raining, so I opened my ___.",
+    "options": [
+      {"text": "umbrella", "score": 100},
+      {"text": "sunglasses", "score": 30, "error": "context"},
+      {"text": "towel", "score": 20, "error": "context"},
+      {"text": "scarf", "score": 40, "error": "context"}
+    ],
+    "answer": "umbrella",
+    "explanation": "“Umbrella” é guarda-chuva, o que se abre quando está chovendo."
+  },
+  {
+    "id": "a2-voc-2",
+    "skill": "vocabulary",
+    "type": "fill_blank",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Adjetivos opostos",
+    "prompt": "This jacket isn’t expensive. It’s very ___.",
+    "hint": "Começa com “c” e tem cinco letras.",
+    "answer": "cheap",
+    "partial_answers": [
+      {"text": "cheaper", "score": 70, "error": "quantity"}
+    ],
+    "explanation": "“Cheap” (barato) é o oposto de “expensive” (caro)."
+  },
+  {
+    "id": "a2-voc-3",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "“Lend” e “borrow”",
+    "prompt": "Could you ___ me your pen for a minute? I’ll give it back.",
+    "options": [
+      {"text": "lend", "score": 100},
+      {"text": "borrow", "score": 70, "error": "lookalike"},
+      {"text": "rent", "score": 40, "error": "meaning"},
+      {"text": "keep", "score": 20, "error": "meaning"}
+    ],
+    "answer": "lend",
+    "explanation": "“Lend” é emprestar para alguém. “Borrow” é pegar emprestado."
+  },
+  {
+    "id": "a2-voc-4",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Saúde",
+    "prompt": "The doctor gave me some ___ for my cough.",
+    "options": [
+      {"text": "medicine", "score": 100},
+      {"text": "recipe", "score": 60, "error": "lookalike"},
+      {"text": "illness", "score": 40, "error": "meaning"},
+      {"text": "nurse", "score": 20, "error": "meaning"}
+    ],
+    "answer": "medicine",
+    "explanation": "“Medicine” é remédio. “Recipe” é receita de comida, não receita médica."
+  },
+  {
+    "id": "a2-rea-1",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Avisos com horários e preços",
+    "passage": "The city museum is open every day except Monday. Tickets cost £8 for adults and £4 for students. Entry is free for everyone on the first Sunday of the month.",
+    "prompt": "When can an adult visit the museum without paying?",
+    "options": [
+      {"text": "On the first Sunday of the month", "score": 100},
+      {"text": "On any Sunday", "score": 70, "error": "overread"},
+      {"text": "On Mondays", "score": 10, "error": "opposite"},
+      {"text": "On any day with a student", "score": 30, "error": "loose_word"}
+    ],
+    "answer": "On the first Sunday of the month",
+    "explanation": "“Entry is free for everyone on the first Sunday of the month”: só no primeiro domingo, não em todos."
+  },
+  {
+    "id": "a2-rea-2",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Bilhetes e recados",
+    "passage": "Hi Sam, thanks for looking after the flat. Please water the plants on Tuesday and Friday. There is some pasta in the kitchen, so help yourself. The neighbour has the spare key if you need it. See you on Sunday! Kate",
+    "prompt": "Who can give Sam another key?",
+    "options": [
+      {"text": "The neighbour", "score": 100},
+      {"text": "Kate’s sister", "score": 20, "error": "invented"},
+      {"text": "The caretaker", "score": 30, "error": "invented"},
+      {"text": "A friend from work", "score": 20, "error": "invented"}
+    ],
+    "answer": "The neighbour",
+    "explanation": "“The neighbour has the spare key”: o vizinho tem a chave reserva."
+  },
+  {
+    "id": "a2-rea-3",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Anúncios de cursos",
+    "passage": "Swimming lessons for adults start on 5 May. Classes are on Tuesday and Thursday evenings and last one hour. You don’t need to be a good swimmer, but you must bring your own towel. Book online before 1 May.",
+    "prompt": "What do people need to bring?",
+    "options": [
+      {"text": "A towel", "score": 100},
+      {"text": "A photo", "score": 10, "error": "invented"},
+      {"text": "A certificate", "score": 30, "error": "loose_word"},
+      {"text": "Some food", "score": 10, "error": "invented"}
+    ],
+    "answer": "A towel",
+    "explanation": "“You must bring your own towel”: cada um leva a sua toalha."
+  },
+  {
+    "id": "a2-rea-4",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Experiências no passado",
+    "passage": "Last summer Ben worked on a farm in France. The days were long and he was always tired, but he liked the other workers and the food was great. He didn’t earn much money, so this year he is going to work in a hotel.",
+    "prompt": "Why is Ben going to work in a different place this year?",
+    "options": [
+      {"text": "He wants to earn more.", "score": 100},
+      {"text": "He didn’t like the people.", "score": 20, "error": "opposite"},
+      {"text": "The food was bad.", "score": 20, "error": "opposite"},
+      {"text": "The farm has closed.", "score": 30, "error": "invented"}
+    ],
+    "answer": "He wants to earn more.",
+    "explanation": "“He didn’t earn much money, so...”: o motivo é o dinheiro. Ele gostou das pessoas e da comida."
+  },
+  {
+    "id": "a2-rea-5",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Cartazes e promoções",
+    "passage": "Rosa’s Café. Free coffee with every breakfast before 9 a.m. Children under five eat free at weekends when an adult buys a main meal. We are closed on Mondays.",
+    "prompt": "When do small children eat free?",
+    "options": [
+      {"text": "On Saturday and Sunday", "score": 100},
+      {"text": "Every day before 9 a.m.", "score": 40, "error": "detail"},
+      {"text": "Every day except Monday", "score": 50, "error": "overread"},
+      {"text": "Only on Mondays", "score": 10, "error": "opposite"}
+    ],
+    "answer": "On Saturday and Sunday",
+    "explanation": "“At weekends” é no fim de semana. Antes das 9h, o que sai de graça é o café."
+  },
+  {
+    "id": "a2-aud-1",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Recados e justificativas",
+    "passage": "Hi Mark, it’s Julia. I’m sorry, but I can’t meet you for lunch today because I have to take my cat to the vet. Are you free tomorrow at one o’clock?",
+    "prompt": "Why can’t Julia have lunch with Mark today?",
+    "options": [
+      {"text": "She has to take her cat to the vet.", "score": 100},
+      {"text": "She is feeling ill.", "score": 40, "error": "partial"},
+      {"text": "She has to work until one o’clock.", "score": 30, "error": "loose_word"},
+      {"text": "She is having lunch with another friend.", "score": 10, "error": "invented"}
+    ],
+    "answer": "She has to take her cat to the vet.",
+    "explanation": "Julia diz “I have to take my cat to the vet”. Uma hora é o horário que ela propõe para amanhã."
+  },
+  {
+    "id": "a2-aud-2",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Informações em hotéis",
+    "passage": "Welcome to the Park Hotel. Breakfast is from seven to ten in the restaurant on the first floor. The swimming pool is closed today, but the gym is open until nine in the evening.",
+    "prompt": "What can guests not use today?",
+    "options": [
+      {"text": "The swimming pool", "score": 100},
+      {"text": "The gym", "score": 50, "error": "detail"},
+      {"text": "The restaurant", "score": 30, "error": "detail"},
+      {"text": "The car park", "score": 10, "error": "invented"}
+    ],
+    "answer": "The swimming pool",
+    "explanation": "“The swimming pool is closed today”. A academia fica aberta até as nove."
+  },
+  {
+    "id": "a2-aud-3",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Recados por telefone",
+    "passage": "This is a message for Mr Brown. Your car is ready. You can collect it any time before six o’clock today. We changed two tyres and the total is ninety pounds. Thank you.",
+    "prompt": "What does Mr Brown need to do?",
+    "options": [
+      {"text": "Collect his car", "score": 100},
+      {"text": "Buy new tyres", "score": 40, "error": "loose_word"},
+      {"text": "Sell his car", "score": 10, "error": "invented"},
+      {"text": "Go to the garage tomorrow", "score": 70, "error": "detail"}
+    ],
+    "answer": "Collect his car",
+    "explanation": "“Your car is ready. You can collect it...”. Os pneus já foram trocados, e o prazo é hoje."
+  },
+  {
+    "id": "a2-aud-4",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "A2",
+    "difficulty": 2,
+    "topic": "Previsão do tempo",
+    "passage": "On Saturday it will be sunny in the morning, but it will start to rain in the afternoon. Sunday will be cloudy and cold, with no rain.",
+    "prompt": "When will it rain?",
+    "options": [
+      {"text": "On Saturday afternoon", "score": 100},
+      {"text": "On Saturday morning", "score": 60, "error": "detail"},
+      {"text": "On Sunday", "score": 30, "error": "detail"},
+      {"text": "All weekend", "score": 40, "error": "overread"}
+    ],
+    "answer": "On Saturday afternoon",
+    "explanation": "“It will start to rain in the afternoon”, no sábado. Domingo será nublado, mas sem chuva."
+  },
+  {
+    "id": "b1-gra-1",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Preposição + verbo com -ing",
+    "prompt": "I’m really looking forward ___ meeting your family.",
+    "answer": "to",
+    "partial_answers": [
+      {"text": "for", "score": 50, "error": "phrasal"},
+      {"text": "at", "score": 20, "error": "phrasal"},
+      {"text": "on", "score": 20, "error": "phrasal"}
+    ],
+    "explanation": "A expressão é “look forward to”. Aqui “to” é preposição, por isso vem seguida de verbo com -ing."
+  },
+  {
+    "id": "b1-gra-2",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Segunda condicional",
+    "prompt": "If I ___ more time, I would learn to play the piano.",
+    "options": [
+      {"text": "had", "score": 100},
+      {"text": "have", "score": 60, "error": "tense"},
+      {"text": "will have", "score": 30, "error": "structure"},
+      {"text": "would have", "score": 50, "error": "structure"}
+    ],
+    "answer": "had",
+    "explanation": "Em situações imaginárias, usamos “if” + passado e “would” na outra parte da frase."
+  },
+  {
+    "id": "b1-gra-3",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Present perfect com “since”",
+    "prompt": "I ___ in this city since 2015.",
+    "options": [
+      {"text": "have lived", "score": 100},
+      {"text": "live", "score": 50, "error": "tense"},
+      {"text": "am living", "score": 40, "error": "tense"},
+      {"text": "lived", "score": 60, "error": "tense"}
+    ],
+    "answer": "have lived",
+    "explanation": "“Since” liga o passado ao presente, por isso pede o present perfect."
+  },
+  {
+    "id": "b1-gra-4",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Voz passiva",
+    "prompt": "The bridge ___ in 1890.",
+    "options": [
+      {"text": "was built", "score": 100},
+      {"text": "built", "score": 60, "error": "structure"},
+      {"text": "has built", "score": 40, "error": "structure"},
+      {"text": "is building", "score": 20, "error": "structure"}
+    ],
+    "answer": "was built",
+    "explanation": "A ponte não construiu nada, ela foi construída: “was” + particípio."
+  },
+  {
+    "id": "b1-gra-5",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Pronomes relativos",
+    "prompt": "He’s the man ___ car was stolen.",
+    "hint": "A palavra indica posse.",
+    "answer": "whose",
+    "partial_answers": [
+      {"text": "who’s", "score": 80, "error": "spelling"},
+      {"text": "whos", "score": 80, "error": "spelling"},
+      {"text": "who", "score": 60, "error": "structure"},
+      {"text": "which", "score": 40, "error": "structure"},
+      {"text": "that", "score": 40, "error": "structure"},
+      {"text": "his", "score": 30, "error": "structure"}
+    ],
+    "explanation": "“Whose” indica posse: o homem cujo carro foi roubado."
+  },
+  {
+    "id": "b1-voc-1",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Combinações com “make” e “do”",
+    "prompt": "I need to ___ a decision by Friday.",
+    "options": [
+      {"text": "make", "score": 100},
+      {"text": "do", "score": 70, "error": "collocation"},
+      {"text": "create", "score": 50, "error": "collocation"},
+      {"text": "build", "score": 30, "error": "collocation"}
+    ],
+    "answer": "make",
+    "explanation": "A combinação natural em inglês é “make a decision” (tomar uma decisão)."
+  },
+  {
+    "id": "b1-voc-2",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Verbos de movimento",
+    "prompt": "The flight was cancelled, so we had to find another way to ___ to Madrid.",
+    "options": [
+      {"text": "get", "score": 100},
+      {"text": "reach", "score": 60, "error": "collocation"},
+      {"text": "visit", "score": 40, "error": "collocation"},
+      {"text": "arrive", "score": 70, "error": "phrasal"}
+    ],
+    "answer": "get",
+    "explanation": "“Get to” é chegar a um lugar. “Reach” e “visit” não levam “to”, e “arrive” pede “in” ou “at”."
+  },
+  {
+    "id": "b1-voc-3",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Phrasal verbs com “run”",
+    "prompt": "We’ve ___ out of milk. Can you buy some?",
+    "options": [
+      {"text": "run", "score": 100},
+      {"text": "gone", "score": 50, "error": "phrasal"},
+      {"text": "got", "score": 40, "error": "phrasal"},
+      {"text": "come", "score": 30, "error": "phrasal"}
+    ],
+    "answer": "run",
+    "explanation": "“Run out of” significa ficar sem alguma coisa."
+  },
+  {
+    "id": "b1-voc-4",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Phrasal verbs do trabalho",
+    "prompt": "She was ___ for the job because she had no experience.",
+    "options": [
+      {"text": "turned down", "score": 100},
+      {"text": "taken on", "score": 50, "error": "phrasal"},
+      {"text": "looked after", "score": 20, "error": "phrasal"},
+      {"text": "given away", "score": 30, "error": "phrasal"}
+    ],
+    "answer": "turned down",
+    "explanation": "“Turn down” é recusar. “Take on” seria contratar, o contrário do que a frase diz."
+  },
+  {
+    "id": "b1-rea-1",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Relatos pessoais",
+    "passage": "When I moved to Dublin, I thought I would miss the sunshine most of all. In fact, what I found hardest was eating alone. That changed when a neighbour invited me to a weekly dinner club. Now I cook for twelve people once a month, and most of them have become friends.",
+    "prompt": "What was most difficult for the writer at first?",
+    "options": [
+      {"text": "Having meals without company", "score": 100},
+      {"text": "Getting used to the weather", "score": 50, "error": "loose_word"},
+      {"text": "Cooking for a large group", "score": 30, "error": "detail"},
+      {"text": "Finding a place to live", "score": 10, "error": "invented"}
+    ],
+    "answer": "Having meals without company",
+    "explanation": "“What I found hardest was eating alone”. O clima era o que a pessoa esperava que fosse difícil, mas não foi."
+  },
+  {
+    "id": "b1-rea-2",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Avisos e instruções",
+    "passage": "Dear residents, the lift will be out of service on Thursday from 8 a.m. while engineers replace some parts. We expect it to be working again by early afternoon. If you have difficulty using the stairs, please call the office before Wednesday evening so that we can arrange help.",
+    "prompt": "What should residents who find the stairs difficult do?",
+    "options": [
+      {"text": "Contact the office in advance", "score": 100},
+      {"text": "Speak to the engineers on Thursday", "score": 30, "error": "loose_word"},
+      {"text": "Call the office on Thursday afternoon", "score": 60, "error": "detail"},
+      {"text": "Use the lift after 8 a.m. on Thursday", "score": 10, "error": "opposite"}
+    ],
+    "answer": "Contact the office in advance",
+    "explanation": "O aviso pede para ligar “before Wednesday evening”, ou seja, antes do dia do conserto."
+  },
+  {
+    "id": "b1-rea-3",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Vantagens e desvantagens",
+    "passage": "I used to drive to work every day, but last year I sold the car. The bus takes longer, and in winter it is not much fun to wait in the cold. Still, I read two books a month now, and I’ve stopped worrying about parking.",
+    "prompt": "What does the writer think about taking the bus?",
+    "options": [
+      {"text": "It has advantages in spite of the longer journey.", "score": 100},
+      {"text": "It was a decision to regret.", "score": 40, "error": "partial"},
+      {"text": "It is faster than driving.", "score": 10, "error": "opposite"},
+      {"text": "It is only pleasant in winter.", "score": 20, "error": "opposite"}
+    ],
+    "answer": "It has advantages in spite of the longer journey.",
+    "explanation": "A pessoa reconhece os problemas, mas “still” introduz o lado bom: ler mais e não pensar em estacionamento."
+  },
+  {
+    "id": "b1-rea-4",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Mensagens de lojas",
+    "passage": "Thank you for your order. Unfortunately, the blue jacket you chose is out of stock until next month. We can send you the same jacket in black this week, or you can wait for the blue one. If you prefer, we will return your money. Please let us know by Friday.",
+    "prompt": "What must the customer do by Friday?",
+    "options": [
+      {"text": "Choose one of the options", "score": 100},
+      {"text": "Return the jacket", "score": 30, "error": "loose_word"},
+      {"text": "Pay for the order", "score": 20, "error": "invented"},
+      {"text": "Collect the black jacket", "score": 50, "error": "partial"}
+    ],
+    "answer": "Choose one of the options",
+    "explanation": "A loja dá três opções e pede uma resposta: “Please let us know by Friday”."
+  },
+  {
+    "id": "b1-aud-1",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Anúncios em estações",
+    "passage": "Good morning, everyone. The ten fifteen train to Bristol will now leave from platform seven, not platform four. It is also running about twenty minutes late because of a signal problem. We’re sorry for any inconvenience.",
+    "prompt": "Which statement about the Bristol train is true?",
+    "options": [
+      {"text": "It will leave late from platform 7.", "score": 100},
+      {"text": "It will leave on time from platform 7.", "score": 60, "error": "partial"},
+      {"text": "It will leave late from platform 4.", "score": 50, "error": "partial"},
+      {"text": "It has been cancelled because of a signal problem.", "score": 20, "error": "overread"}
+    ],
+    "answer": "It will leave late from platform 7.",
+    "explanation": "Mudaram duas coisas: a plataforma (“from platform seven, not platform four”) e o horário (“twenty minutes late”)."
+  },
+  {
+    "id": "b1-aud-2",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Hábitos e mudanças",
+    "passage": "I started running last year because my doctor told me to exercise more. At first I hated it, and I could only run for five minutes. These days I go out three times a week, and honestly, it’s the best part of my day.",
+    "prompt": "How does the speaker feel about running now?",
+    "options": [
+      {"text": "It is something to enjoy.", "score": 100},
+      {"text": "It is still very unpleasant.", "score": 40, "error": "partial"},
+      {"text": "It is useful but boring.", "score": 30, "error": "invented"},
+      {"text": "It takes up too much time.", "score": 10, "error": "invented"}
+    ],
+    "answer": "It is something to enjoy.",
+    "explanation": "No começo a pessoa odiava, mas agora correr é “the best part of my day”."
+  },
+  {
+    "id": "b1-aud-3",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Instruções em passeios",
+    "passage": "Before we start the tour, a few quick points. You can take photos in the garden, but not inside the house. Please leave large bags at the entrance. The tour takes about an hour, and there is a café at the end.",
+    "prompt": "Where can visitors take photos?",
+    "options": [
+      {"text": "In the garden", "score": 100},
+      {"text": "Inside the house", "score": 20, "error": "opposite"},
+      {"text": "Only at the entrance", "score": 40, "error": "detail"},
+      {"text": "Everywhere on the tour", "score": 50, "error": "overread"}
+    ],
+    "answer": "In the garden",
+    "explanation": "“You can take photos in the garden, but not inside the house”."
+  },
+  {
+    "id": "b1-aud-4",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Combinar compromissos",
+    "passage": "Hi Laura, it’s Dan. I’ve booked the restaurant for Friday, but they only had a table at half past eight, not at seven. I hope that’s not too late for you. If it is, call me and I’ll try another place.",
+    "prompt": "Why is Dan calling?",
+    "options": [
+      {"text": "To explain a change of time", "score": 100},
+      {"text": "To cancel the dinner", "score": 30, "error": "invented"},
+      {"text": "To ask for an address", "score": 10, "error": "invented"},
+      {"text": "To apologise for being late", "score": 50, "error": "loose_word"}
+    ],
+    "answer": "To explain a change of time",
+    "explanation": "Só havia mesa às 8h30, e não às 7h. Dan quer saber se o horário serve."
+  },
+  {
+    "id": "b1-aud-5",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "B1",
+    "difficulty": 3,
+    "topic": "Trabalho e rotina",
+    "passage": "I thought working from home would be easy. The hard part is that I never really stop. I answer emails at dinner and even on Sundays. So next month I’m going to rent a small office near my flat.",
+    "prompt": "Why is the speaker going to rent an office?",
+    "options": [
+      {"text": "To separate work from free time", "score": 100},
+      {"text": "To work with other people", "score": 30, "error": "invented"},
+      {"text": "To have a better computer", "score": 20, "error": "invented"},
+      {"text": "To be closer to clients", "score": 40, "error": "loose_word"}
+    ],
+    "answer": "To separate work from free time",
+    "explanation": "O problema é “I never really stop”: a pessoa trabalha até no jantar e no domingo."
+  },
+  {
+    "id": "b2-gra-1",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Past perfect e particípios",
+    "prompt": "By the time we got to the cinema, the film had already ___.",
+    "hint": "Use o verbo “begin”.",
+    "answer": "begun",
+    "partial_answers": [
+      {"text": "began", "score": 70, "error": "verb_form"},
+      {"text": "begin", "score": 40, "error": "verb_form"},
+      {"text": "beginning", "score": 40, "error": "verb_form"},
+      {"text": "begins", "score": 30, "error": "verb_form"}
+    ],
+    "explanation": "O past perfect usa “had” + particípio: begin → began → begun."
+  },
+  {
+    "id": "b2-gra-2",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Deduções sobre o passado",
+    "prompt": "It ___ have been Paul you saw yesterday. He’s been in Japan since Monday.",
+    "options": [
+      {"text": "can’t", "score": 100},
+      {"text": "must", "score": 30, "error": "modal"},
+      {"text": "should", "score": 40, "error": "modal"},
+      {"text": "needn’t", "score": 60, "error": "modal"}
+    ],
+    "answer": "can’t",
+    "explanation": "“Can’t have” + particípio indica certeza de que algo não aconteceu."
+  },
+  {
+    "id": "b2-gra-3",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "“Wish” com o passado",
+    "prompt": "I wish I ___ to him before he left.",
+    "options": [
+      {"text": "had spoken", "score": 100},
+      {"text": "spoke", "score": 70, "error": "tense"},
+      {"text": "have spoken", "score": 50, "error": "tense"},
+      {"text": "would speak", "score": 40, "error": "tense"}
+    ],
+    "answer": "had spoken",
+    "explanation": "Para lamentar algo que já passou, usamos “wish” + past perfect."
+  },
+  {
+    "id": "b2-gra-4",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Verbos seguidos de -ing",
+    "prompt": "He denied ___ the money.",
+    "hint": "Use uma forma do verbo “take”.",
+    "answer": "taking",
+    "partial_answers": [
+      {"text": "to take", "score": 60, "error": "verb_form"},
+      {"text": "take", "score": 50, "error": "verb_form"},
+      {"text": "took", "score": 40, "error": "verb_form"},
+      {"text": "taken", "score": 40, "error": "verb_form"}
+    ],
+    "explanation": "Depois de “deny” o verbo vai para a forma -ing: “denied taking”.",
+    "accepted_answers": [
+      "having taken"
+    ]
+  },
+  {
+    "id": "b2-voc-1",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Phrasal verbs com “put”",
+    "prompt": "The meeting has been put ___ until next week because the director is ill.",
+    "options": [
+      {"text": "off", "score": 100},
+      {"text": "out", "score": 40, "error": "phrasal"},
+      {"text": "up", "score": 30, "error": "phrasal"},
+      {"text": "away", "score": 50, "error": "phrasal"}
+    ],
+    "answer": "off",
+    "explanation": "“Put off” significa adiar."
+  },
+  {
+    "id": "b2-voc-2",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Combinações com “take”",
+    "prompt": "The new rules will ___ effect on the first of January.",
+    "options": [
+      {"text": "take", "score": 100},
+      {"text": "make", "score": 60, "error": "collocation"},
+      {"text": "do", "score": 40, "error": "collocation"},
+      {"text": "give", "score": 30, "error": "collocation"}
+    ],
+    "answer": "take",
+    "explanation": "“Take effect” significa entrar em vigor."
+  },
+  {
+    "id": "b2-voc-3",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Phrasal verbs com “come”",
+    "prompt": "The company is trying to ___ up with a solution.",
+    "options": [
+      {"text": "come", "score": 100},
+      {"text": "keep", "score": 60, "error": "phrasal"},
+      {"text": "catch", "score": 40, "error": "phrasal"},
+      {"text": "put", "score": 30, "error": "phrasal"}
+    ],
+    "answer": "come",
+    "explanation": "“Come up with” significa pensar em uma ideia ou solução."
+  },
+  {
+    "id": "b2-voc-4",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Expressões com “there’s no”",
+    "prompt": "There’s no ___ in arguing with him; he never changes his mind.",
+    "options": [
+      {"text": "point", "score": 100},
+      {"text": "reason", "score": 50, "error": "collocation"},
+      {"text": "need", "score": 40, "error": "collocation"},
+      {"text": "worth", "score": 60, "error": "lookalike"}
+    ],
+    "answer": "point",
+    "explanation": "“There’s no point in” + -ing significa que não adianta fazer algo."
+  },
+  {
+    "id": "b2-voc-5",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Adjetivos de intensidade",
+    "prompt": "The evidence was so ___ that the jury took only ten minutes to decide.",
+    "options": [
+      {"text": "overwhelming", "score": 100},
+      {"text": "overwhelmed", "score": 70, "error": "verb_form"},
+      {"text": "overdue", "score": 30, "error": "lookalike"},
+      {"text": "overall", "score": 20, "error": "lookalike"}
+    ],
+    "answer": "overwhelming",
+    "explanation": "“Overwhelming evidence” são provas esmagadoras. “Overwhelmed” descreve quem se sente sobrecarregado."
+  },
+  {
+    "id": "b2-rea-1",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Textos com argumentos opostos",
+    "passage": "Supporters of the four-day week often point to trials in which productivity stayed the same or even rose. Critics reply that most of these trials involved office-based companies that volunteered to take part. Whether the results would hold in hospitals, factories or schools, they argue, remains largely untested.",
+    "prompt": "What is the critics’ main concern?",
+    "options": [
+      {"text": "The findings may not apply to other kinds of workplace.", "score": 100},
+      {"text": "Productivity fell in most of the companies involved.", "score": 20, "error": "opposite"},
+      {"text": "Office workers did not enjoy the shorter week.", "score": 10, "error": "invented"},
+      {"text": "Hospitals and schools have refused to take part in trials.", "score": 40, "error": "overread"}
+    ],
+    "answer": "The findings may not apply to other kinds of workplace.",
+    "explanation": "Os críticos questionam se os resultados “would hold” (se manteriam) fora dos escritórios. Eles não negam os resultados em si."
+  },
+  {
+    "id": "b2-rea-2",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Textos com argumentos opostos",
+    "passage": "When the council closed the high street to cars last spring, shopkeepers predicted disaster. A year on, sales figures tell a different story: takings are up by almost a tenth, and three empty shops have found tenants. Even so, some owners insist that the good weather, rather than the ban, deserves the credit.",
+    "prompt": "What do some shop owners believe?",
+    "options": [
+      {"text": "The weather explains the improvement.", "score": 100},
+      {"text": "The ban should cover more streets.", "score": 20, "error": "invented"},
+      {"text": "Sales have fallen since the ban.", "score": 20, "error": "opposite"},
+      {"text": "More shops will soon close.", "score": 30, "error": "partial"}
+    ],
+    "answer": "The weather explains the improvement.",
+    "explanation": "Eles dizem que o mérito é do tempo bom, “rather than the ban”."
+  },
+  {
+    "id": "b2-rea-3",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Cartas de reclamação",
+    "passage": "Dear Ms Hall, I appreciate the offer of a full refund, but it does not address my main complaint. The faulty heater was reported three times before anyone came, and during that period we had a newborn baby in an unheated flat. I would like to know what will be done to prevent this from happening to other tenants.",
+    "prompt": "What does the writer want most?",
+    "options": [
+      {"text": "Action to stop the problem from happening again", "score": 100},
+      {"text": "A larger refund", "score": 40, "error": "loose_word"},
+      {"text": "A new heater for the flat", "score": 50, "error": "partial"},
+      {"text": "Permission to leave the flat early", "score": 20, "error": "invented"}
+    ],
+    "answer": "Action to stop the problem from happening again",
+    "explanation": "O reembolso já foi oferecido. A pessoa quer saber “what will be done to prevent this”."
+  },
+  {
+    "id": "b2-rea-4",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Textos que contestam uma ideia comum",
+    "passage": "Learning an instrument as an adult is often described as harder than learning as a child. Teachers who work with both groups are less certain. Adults, they say, practise more sensibly and understand theory faster; what holds them back is embarrassment at sounding like beginners.",
+    "prompt": "According to the teachers, what is the main obstacle for adults?",
+    "options": [
+      {"text": "Feeling self-conscious", "score": 100},
+      {"text": "Having no time to practise", "score": 30, "error": "invented"},
+      {"text": "Finding theory difficult", "score": 20, "error": "opposite"},
+      {"text": "Moving their fingers slowly", "score": 20, "error": "invented"}
+    ],
+    "answer": "Feeling self-conscious",
+    "explanation": "“What holds them back is embarrassment”: a vergonha de soar como iniciante."
+  },
+  {
+    "id": "b2-aud-1",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Histórias contadas em tom informal",
+    "passage": "I’d been dreading the presentation for weeks. My slides crashed two minutes in, so I just put the remote down and talked. Oddly enough, people said it was the clearest talk of the day. I’m not sure I’ll bother with slides next time.",
+    "prompt": "What do we learn about the presentation?",
+    "options": [
+      {"text": "It went well in spite of a technical problem.", "score": 100},
+      {"text": "It was cancelled when the slides failed.", "score": 40, "error": "overread"},
+      {"text": "It was criticised for being unclear.", "score": 10, "error": "opposite"},
+      {"text": "It was prepared at the last minute.", "score": 30, "error": "invented"}
+    ],
+    "answer": "It went well in spite of a technical problem.",
+    "explanation": "Os slides travaram, mas o público achou “the clearest talk of the day”."
+  },
+  {
+    "id": "b2-aud-2",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Opiniões em reuniões de trabalho",
+    "passage": "We did look at the cheaper supplier, and on paper the savings were attractive. But once you factor in delivery times and the number of faulty parts, we’d probably end up paying more. So, for now, I’d rather we stuck with the company we have.",
+    "prompt": "What does the speaker recommend?",
+    "options": [
+      {"text": "Keeping the current supplier", "score": 100},
+      {"text": "Changing to the cheaper supplier", "score": 40, "error": "partial"},
+      {"text": "Asking the current supplier for a discount", "score": 30, "error": "invented"},
+      {"text": "Using both suppliers for a while", "score": 20, "error": "invented"}
+    ],
+    "answer": "Keeping the current supplier",
+    "explanation": "“I’d rather we stuck with the company we have”: “stick with” significa continuar com."
+  },
+  {
+    "id": "b2-aud-3",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Discussão de dados",
+    "passage": "I know the report says visitor numbers are down, but look at when it was written. The museum was closed for repairs for two of those three months. Compare the same period next year and I think you’ll see a very different picture.",
+    "prompt": "What does the speaker think of the report?",
+    "options": [
+      {"text": "Its figures give the wrong impression.", "score": 100},
+      {"text": "Its figures were invented.", "score": 50, "error": "overread"},
+      {"text": "It proves the museum is failing.", "score": 30, "error": "partial"},
+      {"text": "It should have been longer.", "score": 10, "error": "invented"}
+    ],
+    "answer": "Its figures give the wrong impression.",
+    "explanation": "O museu ficou fechado em dois dos três meses, então a queda de visitantes engana."
+  },
+  {
+    "id": "b2-aud-4",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "B2",
+    "difficulty": 4,
+    "topic": "Reações e sentimentos",
+    "passage": "To be honest, I only applied because my sister kept pushing me. I didn’t think I had a chance. When they rang to offer me the place, I actually asked them if they had the right number.",
+    "prompt": "How did the speaker react to the offer?",
+    "options": [
+      {"text": "With disbelief", "score": 100},
+      {"text": "With disappointment", "score": 30, "error": "tone"},
+      {"text": "With anger", "score": 10, "error": "tone"},
+      {"text": "With indifference", "score": 40, "error": "tone"}
+    ],
+    "answer": "With disbelief",
+    "explanation": "Perguntar “if they had the right number” mostra que a pessoa não acreditou na notícia."
+  },
+  {
+    "id": "c1-gra-1",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Inversão com “not until”",
+    "prompt": "Not until the results were published ___ the scale of the problem.",
+    "options": [
+      {"text": "did they realise", "score": 100},
+      {"text": "they realised", "score": 40, "error": "word_order"},
+      {"text": "they did realise", "score": 50, "error": "word_order"},
+      {"text": "had they realise", "score": 70, "error": "verb_form"}
+    ],
+    "answer": "did they realise",
+    "explanation": "Quando “Not until...” abre a frase, a oração principal sofre inversão: auxiliar + sujeito + verbo."
+  },
+  {
+    "id": "c1-gra-2",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "“It’s high time” + passado",
+    "prompt": "It’s high time the government ___ this issue seriously.",
+    "hint": "Use o verbo “take”.",
+    "answer": "took",
+    "partial_answers": [
+      {"text": "should take", "score": 70, "error": "structure"},
+      {"text": "takes", "score": 50, "error": "tense"},
+      {"text": "take", "score": 50, "error": "verb_form"},
+      {"text": "taken", "score": 40, "error": "verb_form"},
+      {"text": "has taken", "score": 40, "error": "tense"}
+    ],
+    "explanation": "Depois de “it’s (high) time” + sujeito, usa-se o passado para falar de algo que já deveria estar acontecendo."
+  },
+  {
+    "id": "c1-gra-3",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Condicional com “had” no início",
+    "prompt": "___ I known about the strike, I would have travelled a day earlier.",
+    "options": [
+      {"text": "Had", "score": 100},
+      {"text": "If", "score": 50, "error": "word_order"},
+      {"text": "Should", "score": 40, "error": "structure"},
+      {"text": "Were", "score": 60, "error": "structure"}
+    ],
+    "answer": "Had",
+    "explanation": "“Had I known” é a forma invertida de “If I had known”."
+  },
+  {
+    "id": "c1-gra-4",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "“No sooner... than”",
+    "prompt": "No sooner had we sat down ___ the fire alarm went off.",
+    "answer": "than",
+    "partial_answers": [
+      {"text": "then", "score": 80, "error": "spelling"},
+      {"text": "when", "score": 70, "error": "structure"},
+      {"text": "that", "score": 40, "error": "structure"},
+      {"text": "before", "score": 40, "error": "structure"}
+    ],
+    "explanation": "O par é “no sooner... than”: mal nos sentamos, o alarme tocou."
+  },
+  {
+    "id": "c1-voc-1",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Phrasal verbs com “down”",
+    "prompt": "The minister tried to ___ the impact of the report, insisting that it changed nothing.",
+    "options": [
+      {"text": "play down", "score": 100},
+      {"text": "let down", "score": 30, "error": "phrasal"},
+      {"text": "stand down", "score": 20, "error": "phrasal"},
+      {"text": "back down", "score": 50, "error": "phrasal"}
+    ],
+    "answer": "play down",
+    "explanation": "“Play down” significa minimizar a importância de algo. “Let down” é decepcionar, “stand down” é renunciar e “back down” é ceder."
+  },
+  {
+    "id": "c1-voc-2",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Verbos formais",
+    "prompt": "The two accounts of the accident are so different that they are impossible to ___.",
+    "options": [
+      {"text": "reconcile", "score": 100},
+      {"text": "retain", "score": 20, "error": "lookalike"},
+      {"text": "reconsider", "score": 50, "error": "lookalike"},
+      {"text": "retrieve", "score": 20, "error": "lookalike"}
+    ],
+    "answer": "reconcile",
+    "explanation": "“Reconcile” é conciliar, tornar compatíveis duas versões."
+  },
+  {
+    "id": "c1-voc-3",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Expressões com “fire”",
+    "prompt": "The new law has come ___ fire from environmental groups.",
+    "options": [
+      {"text": "under", "score": 100},
+      {"text": "into", "score": 50, "error": "phrasal"},
+      {"text": "over", "score": 40, "error": "phrasal"},
+      {"text": "onto", "score": 30, "error": "phrasal"}
+    ],
+    "answer": "under",
+    "explanation": "“Come under fire” significa ser alvo de críticas."
+  },
+  {
+    "id": "c1-voc-4",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Habilidades",
+    "prompt": "He has a ___ for remembering names: he never forgets one.",
+    "options": [
+      {"text": "knack", "score": 100},
+      {"text": "hint", "score": 20, "error": "meaning"},
+      {"text": "grasp", "score": 60, "error": "meaning"},
+      {"text": "glimpse", "score": 20, "error": "meaning"}
+    ],
+    "answer": "knack",
+    "explanation": "“Have a knack for” é ter jeito, talento natural para algo."
+  },
+  {
+    "id": "c1-rea-1",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Atitude do autor em críticas",
+    "passage": "The restored theatre has been praised for its fidelity to the original plans, and rightly so. Yet fidelity has its price. The sightlines that frustrated audiences in 1904 frustrate them still, and one wonders whether the original architects, had they been given a second chance, would have preserved a flaw so carefully.",
+    "prompt": "What is the writer’s attitude to the restoration?",
+    "options": [
+      {"text": "Appreciative, but critical of keeping an original defect", "score": 100},
+      {"text": "Enthusiastic about every aspect of the work", "score": 60, "error": "partial"},
+      {"text": "Dismissive of it as a waste of money", "score": 20, "error": "opposite"},
+      {"text": "Doubtful that it followed the original plans", "score": 20, "error": "opposite"}
+    ],
+    "answer": "Appreciative, but critical of keeping an original defect",
+    "explanation": "O autor concorda com o elogio (“and rightly so”), mas lamenta que um defeito, a má visibilidade do palco, tenha sido preservado."
+  },
+  {
+    "id": "c1-rea-2",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Causas ditas de forma indireta",
+    "passage": "Open-plan offices were sold to us as engines of collaboration. The evidence suggests something closer to the reverse: deprived of walls, people put on headphones and send emails to colleagues sitting three metres away. That the design persists owes less to any belief in its benefits than to the price of floor space.",
+    "prompt": "According to the writer, why do companies keep open-plan offices?",
+    "options": [
+      {"text": "They save money on space.", "score": 100},
+      {"text": "They encourage teamwork.", "score": 40, "error": "partial"},
+      {"text": "Employees prefer them.", "score": 20, "error": "invented"},
+      {"text": "They make supervision easier.", "score": 30, "error": "invented"}
+    ],
+    "answer": "They save money on space.",
+    "explanation": "“Owes less to... than to the price of floor space”: o motivo principal é o preço do metro quadrado."
+  },
+  {
+    "id": "c1-rea-3",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Crítica de livros",
+    "passage": "The minister’s memoir is remarkable chiefly for its omissions. The scandal that ended her career receives a single paragraph, and colleagues who resigned in protest are thanked, without irony, for their years of service. Readers hoping for candour will have to wait for someone else’s book.",
+    "prompt": "What is the writer’s main criticism of the memoir?",
+    "options": [
+      {"text": "It avoids the difficult subjects.", "score": 100},
+      {"text": "It is unfair to colleagues.", "score": 40, "error": "loose_word"},
+      {"text": "It contains factual errors.", "score": 30, "error": "invented"},
+      {"text": "It spends too long on the scandal.", "score": 20, "error": "opposite"}
+    ],
+    "answer": "It avoids the difficult subjects.",
+    "explanation": "O texto diz que o livro se destaca “for its omissions”: o escândalo ocupa um só parágrafo."
+  },
+  {
+    "id": "c1-rea-4",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Causa e coincidência",
+    "passage": "It is tempting to credit the fall in crime to the new cameras. The difficulty is that crime fell by the same amount in neighbouring towns, none of which had installed any. The cameras may well be useful, but these figures are not the place to look for proof.",
+    "prompt": "What does the writer argue?",
+    "options": [
+      {"text": "The figures do not prove that the cameras worked.", "score": 100},
+      {"text": "The cameras should be removed.", "score": 50, "error": "overread"},
+      {"text": "Crime has risen in neighbouring towns.", "score": 20, "error": "opposite"},
+      {"text": "The cameras cost too much.", "score": 10, "error": "invented"}
+    ],
+    "answer": "The figures do not prove that the cameras worked.",
+    "explanation": "O crime caiu igual nas cidades sem câmeras. O autor não diz que elas são inúteis, só que falta prova."
+  },
+  {
+    "id": "c1-aud-1",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Sentimentos ditos de forma indireta",
+    "passage": "People keep asking whether I regret leaving the firm. Well, I won’t pretend the salary wasn’t nice. But I’d reached the point where I was measuring my weeks by how quickly they were over, and no bonus makes up for that. If anything, I wish I’d gone sooner.",
+    "prompt": "How does the speaker feel about leaving the firm?",
+    "options": [
+      {"text": "It was the right decision, though it came late.", "score": 100},
+      {"text": "It was a mistake because of the lost income.", "score": 30, "error": "loose_word"},
+      {"text": "It would have been avoidable with a better bonus.", "score": 40, "error": "loose_word"},
+      {"text": "It is still too early to judge the decision.", "score": 20, "error": "invented"}
+    ],
+    "answer": "It was the right decision, though it came late.",
+    "explanation": "“If anything, I wish I’d gone sooner”: o único arrependimento é não ter saído antes."
+  },
+  {
+    "id": "c1-aud-2",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Críticas indiretas",
+    "passage": "The council keeps telling us the consultation is genuine. Perhaps it is. But when the contractors have already been booked and the signs have already been printed, you’ll forgive me for wondering what exactly we’re being consulted about.",
+    "prompt": "What does the speaker suggest?",
+    "options": [
+      {"text": "The decision has already been made.", "score": 100},
+      {"text": "The consultation was badly advertised.", "score": 40, "error": "invented"},
+      {"text": "The contractors should be replaced.", "score": 20, "error": "loose_word"},
+      {"text": "The public has shown little interest.", "score": 20, "error": "invented"}
+    ],
+    "answer": "The decision has already been made.",
+    "explanation": "Se já há empresa contratada e placas impressas, a consulta não muda mais nada."
+  },
+  {
+    "id": "c1-aud-3",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Crítica de teatro",
+    "passage": "The first half of the play drags, there’s no denying it, and I saw at least two people slip out at the interval. More fool them. The last twenty minutes are as good as anything I’ve seen on a stage this year.",
+    "prompt": "What is the speaker’s opinion of the play?",
+    "options": [
+      {"text": "It is worth staying until the end.", "score": 100},
+      {"text": "It is disappointing throughout.", "score": 50, "error": "partial"},
+      {"text": "It should be much longer.", "score": 10, "error": "invented"},
+      {"text": "It starts better than it finishes.", "score": 20, "error": "opposite"}
+    ],
+    "answer": "It is worth staying until the end.",
+    "explanation": "“More fool them” critica quem saiu no intervalo: os últimos vinte minutos compensam."
+  },
+  {
+    "id": "c1-aud-4",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "C1",
+    "difficulty": 5,
+    "topic": "Opiniões com ressalvas",
+    "passage": "I’m all for new technology in schools, but let’s not pretend tablets teach anyone to read. A good teacher with a box of old books will beat a bad one with the latest software every time.",
+    "prompt": "What matters most, according to the speaker?",
+    "options": [
+      {"text": "The quality of the teaching", "score": 100},
+      {"text": "Having the latest equipment", "score": 20, "error": "opposite"},
+      {"text": "The number of books", "score": 40, "error": "loose_word"},
+      {"text": "Training in technology", "score": 30, "error": "invented"}
+    ],
+    "answer": "The quality of the teaching",
+    "explanation": "Um bom professor com livros velhos “will beat a bad one with the latest software”."
+  },
+  {
+    "id": "c2-gra-1",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Condicionais com inversão",
+    "prompt": "___ the committee to reject the proposal, years of work would be lost.",
+    "options": [
+      {"text": "Were", "score": 100},
+      {"text": "Should", "score": 60, "error": "structure"},
+      {"text": "Had", "score": 40, "error": "structure"},
+      {"text": "If", "score": 50, "error": "word_order"}
+    ],
+    "answer": "Were",
+    "explanation": "“Were + sujeito + to + verbo” é a forma invertida e formal de “If the committee were to reject...”."
+  },
+  {
+    "id": "c2-gra-2",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Inversão com “so”",
+    "prompt": "So compelling ___ that even the sceptics were won over.",
+    "options": [
+      {"text": "was her argument", "score": 100},
+      {"text": "her argument was", "score": 50, "error": "word_order"},
+      {"text": "did her argument", "score": 60, "error": "structure"},
+      {"text": "her argument had been", "score": 30, "error": "word_order"}
+    ],
+    "answer": "was her argument",
+    "explanation": "Quando “so” + adjetivo abre a frase, o verbo “to be” vem antes do sujeito."
+  },
+  {
+    "id": "c2-gra-3",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Concessão com “as”",
+    "prompt": "Try ___ he might, he could not make the lock turn.",
+    "options": [
+      {"text": "as", "score": 100},
+      {"text": "that", "score": 40, "error": "structure"},
+      {"text": "how", "score": 50, "error": "structure"},
+      {"text": "so", "score": 30, "error": "structure"}
+    ],
+    "answer": "as",
+    "explanation": "“Try as he might” significa por mais que tentasse."
+  },
+  {
+    "id": "c2-gra-4",
+    "skill": "grammar",
+    "type": "fill_blank",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Subjuntivo em expressões fixas",
+    "prompt": "Be that ___ it may, we still have to pay the bill.",
+    "answer": "as",
+    "partial_answers": [
+      {"text": "how", "score": 40, "error": "structure"},
+      {"text": "so", "score": 40, "error": "structure"},
+      {"text": "if", "score": 40, "error": "structure"},
+      {"text": "though", "score": 40, "error": "structure"},
+      {"text": "that", "score": 30, "error": "structure"}
+    ],
+    "explanation": "“Be that as it may” é uma expressão formal: seja como for."
+  },
+  {
+    "id": "c2-voc-1",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Adjetivos parecidos na escrita",
+    "prompt": "Her apology was widely seen as ___: it came only after sponsors threatened to withdraw.",
+    "options": [
+      {"text": "disingenuous", "score": 100},
+      {"text": "ingenuous", "score": 50, "error": "lookalike"},
+      {"text": "ingenious", "score": 40, "error": "lookalike"},
+      {"text": "indigenous", "score": 10, "error": "lookalike"}
+    ],
+    "answer": "disingenuous",
+    "explanation": "“Disingenuous” significa insincero, dissimulado. “Ingenuous” (ingênuo, franco) é praticamente o oposto, e “ingenious” é engenhoso."
+  },
+  {
+    "id": "c2-voc-2",
+    "skill": "vocabulary",
+    "type": "fill_blank",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Expressões idiomáticas",
+    "prompt": "He’s usually careful with money, but he threw caution to the ___ and bought a sports car.",
+    "hint": "É uma expressão idiomática.",
+    "answer": "wind",
+    "accepted_answers": [
+      "winds"
+    ],
+    "partial_answers": [
+      {"text": "air", "score": 60, "error": "collocation"},
+      {"text": "sky", "score": 40, "error": "collocation"},
+      {"text": "sea", "score": 30, "error": "collocation"},
+      {"text": "water", "score": 30, "error": "collocation"}
+    ],
+    "explanation": "“Throw caution to the wind” significa deixar a prudência de lado e arriscar."
+  },
+  {
+    "id": "c2-voc-3",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Adjetivos formais",
+    "prompt": "The link between the two cases was at best ___, and the argument soon collapsed.",
+    "options": [
+      {"text": "tenuous", "score": 100},
+      {"text": "tenacious", "score": 50, "error": "lookalike"},
+      {"text": "strenuous", "score": 40, "error": "lookalike"},
+      {"text": "tedious", "score": 30, "error": "lookalike"}
+    ],
+    "answer": "tenuous",
+    "explanation": "“Tenuous” é frágil, sem base firme. “Tenacious” é persistente e “strenuous” é cansativo."
+  },
+  {
+    "id": "c2-voc-4",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Verbos formais",
+    "prompt": "Far from settling the dispute, his remarks only ___ it.",
+    "options": [
+      {"text": "exacerbated", "score": 100},
+      {"text": "alleviated", "score": 40, "error": "meaning"},
+      {"text": "exonerated", "score": 20, "error": "lookalike"},
+      {"text": "extrapolated", "score": 20, "error": "lookalike"}
+    ],
+    "answer": "exacerbated",
+    "explanation": "“Exacerbate” é agravar. “Alleviate” seria o contrário, aliviar."
+  },
+  {
+    "id": "c2-rea-1",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Argumentação em textos acadêmicos",
+    "passage": "It is a commonplace that the historian must avoid judging the past by the standards of the present. What is less often conceded is that the injunction is itself a standard of the present: earlier chroniclers moralised without embarrassment, and would have found our scruples quaint. The detachment we prize, in short, is no less of its time than the partiality we deplore.",
+    "prompt": "What is the writer’s central point?",
+    "options": [
+      {"text": "The ideal of neutrality is itself a product of its period.", "score": 100},
+      {"text": "Modern historians should return to moral judgement.", "score": 50, "error": "overread"},
+      {"text": "Earlier chroniclers were more objective than is assumed.", "score": 20, "error": "opposite"},
+      {"text": "The past can be understood only by those who lived it.", "score": 30, "error": "loose_word"}
+    ],
+    "answer": "The ideal of neutrality is itself a product of its period.",
+    "explanation": "“no less of its time”: o distanciamento também é um valor de época. O autor não defende a volta do moralismo."
+  },
+  {
+    "id": "c2-rea-2",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Interpretação de crítica literária",
+    "passage": "To call the novel unfinished is to miss the point. Its final chapter breaks off in mid-sentence, certainly, but the book has spent four hundred pages teaching us to distrust conclusions. A tidy ending would have been the only real failure of nerve.",
+    "prompt": "How does the writer view the abrupt ending?",
+    "options": [
+      {"text": "As consistent with the book’s outlook", "score": 100},
+      {"text": "As a flaw in an otherwise fine novel", "score": 40, "error": "opposite"},
+      {"text": "As proof that the author lost interest", "score": 20, "error": "invented"},
+      {"text": "As a sign that pages are missing", "score": 30, "error": "loose_word"}
+    ],
+    "answer": "As consistent with the book’s outlook",
+    "explanation": "O livro ensina a “distrust conclusions”, então terminar sem conclusão combina com ele."
+  },
+  {
+    "id": "c2-rea-3",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Ironia em textos de opinião",
+    "passage": "The committee’s report commends the department for its transparency, a quality it infers, one assumes, from the forty pages that were supplied with every figure blacked out. One looks forward to learning what concealment would have involved.",
+    "prompt": "What is the writer’s real view of the department?",
+    "options": [
+      {"text": "It was secretive.", "score": 100},
+      {"text": "It was admirably open.", "score": 40, "error": "tone"},
+      {"text": "It was slow to respond.", "score": 30, "error": "invented"},
+      {"text": "It was unfairly criticised.", "score": 20, "error": "tone"}
+    ],
+    "answer": "It was secretive.",
+    "explanation": "O elogio à transparência é irônico: os documentos vieram com todos os números cobertos."
+  },
+  {
+    "id": "c2-rea-4",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Analogias em ensaios",
+    "passage": "Translators are routinely praised for being invisible, which is rather like complimenting a pianist on the silence of the piano. What we hear in a translated novel is always a performance. The question worth asking is not whether the translator is present but whether the playing is any good.",
+    "prompt": "What is the writer’s central point?",
+    "options": [
+      {"text": "Translation should be judged as a performance.", "score": 100},
+      {"text": "A good translator leaves no trace.", "score": 40, "error": "partial"},
+      {"text": "Translated novels are inferior to the originals.", "score": 20, "error": "invented"},
+      {"text": "Translators should also be musicians.", "score": 10, "error": "loose_word"}
+    ],
+    "answer": "Translation should be judged as a performance.",
+    "explanation": "O autor compara o tradutor a um pianista: a presença dele é inevitável, e o que importa é a qualidade."
+  },
+  {
+    "id": "c2-aud-1",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Ironia",
+    "passage": "The chairman’s speech was a masterclass in saying nothing at length. We were told that lessons had been learned, though not which ones, and that those responsible would be held to account, though not by whom. I came away, I must say, considerably better informed about the quality of the catering.",
+    "prompt": "What does the speaker imply about the speech?",
+    "options": [
+      {"text": "It was evasive and lacked substance.", "score": 100},
+      {"text": "It was informative but far too long.", "score": 50, "error": "tone"},
+      {"text": "It was frank about who was responsible.", "score": 10, "error": "opposite"},
+      {"text": "It dealt mainly with practical arrangements.", "score": 40, "error": "loose_word"}
+    ],
+    "answer": "It was evasive and lacked substance.",
+    "explanation": "O tom é irônico: “a masterclass in saying nothing”. A menção ao bufê sugere que nada de útil foi dito no discurso."
+  },
+  {
+    "id": "c2-aud-2",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Ironia",
+    "passage": "I wouldn’t go so far as to say the merger was a mistake. Let’s just say that if its purpose was to keep the lawyers in work, it has succeeded beyond anyone’s expectations.",
+    "prompt": "What does the speaker think of the merger?",
+    "options": [
+      {"text": "It has achieved little of real value.", "score": 100},
+      {"text": "It has been surprisingly successful.", "score": 50, "error": "tone"},
+      {"text": "It was necessary despite the cost.", "score": 30, "error": "invented"},
+      {"text": "It should have happened sooner.", "score": 10, "error": "invented"}
+    ],
+    "answer": "It has achieved little of real value.",
+    "explanation": "O elogio é irônico: o único “sucesso” foi dar trabalho aos advogados."
+  },
+  {
+    "id": "c2-aud-3",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Humor e subentendidos",
+    "passage": "My brother has many gifts, and you needn’t take my word for it. Give him five minutes and he’ll list them for you himself.",
+    "prompt": "What does the speaker imply about the brother?",
+    "options": [
+      {"text": "He is boastful.", "score": 100},
+      {"text": "He is modest.", "score": 20, "error": "opposite"},
+      {"text": "He is shy.", "score": 10, "error": "invented"},
+      {"text": "He is unreliable.", "score": 40, "error": "tone"}
+    ],
+    "answer": "He is boastful.",
+    "explanation": "Se em cinco minutos ele mesmo lista os próprios talentos, a crítica é que ele se gaba."
+  },
+  {
+    "id": "c2-aud-4",
+    "skill": "audio",
+    "type": "multiple_choice",
+    "cefr_level": "C2",
+    "difficulty": 6,
+    "topic": "Eufemismos",
+    "passage": "They’ve described the delay as a strategic pause, which is a lovely phrase. I must remember it the next time I’m late with the rent.",
+    "prompt": "What does the speaker think of the phrase “strategic pause”?",
+    "options": [
+      {"text": "It is an excuse.", "score": 100},
+      {"text": "It is reasonable.", "score": 40, "error": "tone"},
+      {"text": "It is too technical.", "score": 20, "error": "invented"},
+      {"text": "It is old-fashioned.", "score": 10, "error": "invented"}
+    ],
+    "answer": "It is an excuse.",
+    "explanation": "Ao dizer que vai usar a frase quando atrasar o aluguel, a pessoa mostra que é só uma desculpa bonita."
+  }
+]

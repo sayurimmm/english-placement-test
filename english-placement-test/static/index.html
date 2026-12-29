@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#1f1f20">
+  <meta name="description" content="Teste de nível de inglês com 25 questões, de A1 a C2.">
+  <meta property="og:title" content="Qual é o seu nível de inglês?">
+  <meta property="og:description" content="Teste com 25 questões que se ajustam às suas respostas, de A1 a C2.">
+  <meta property="og:type" content="website">
+  <title>Teste de nível de inglês</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <main>
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <!-- 1. Boas-vindas -->
+    <section id="screen-welcome" class="welcome" hidden>
+      <div class="intro">
+        <h1 tabindex="-1">Qual é o seu nível de inglês?</h1>
+        <p>
+          São 25 questões de gramática, vocabulário, leitura e áudio. Elas ficam mais fáceis ou mais difíceis conforme você
+          responde. No final você vê seu nível, de A1 a C2, e a correção de cada uma.
+        </p>
+        <p>Não sabe a resposta? Marque “Não sei”. Respondeu sem certeza? Marque que está
+          em dúvida. Isso não tira pontos e ajuda a descobrir o que você precisa estudar.</p>
+        <p>
+          Dá para voltar e mudar respostas até você finalizar. Depois disso, o teste
+          não pode ser refeito.
+        </p>
+
+        <div class="sound">
+          <span>Use fones ou ligue o som.</span>
+          <button type="button" id="test-audio" class="link">Testar o som</button>
+          <p id="audio-check-status" class="note" role="status"></p>
+        </div>
+
+        <button type="button" id="start" class="button">Começar o teste</button>
+        <p class="note">Não pedimos seu nome nem e-mail.</p>
+      </div>
+
+      <div class="example">
+        <h2>Um exemplo para experimentar</h2>
+        <p id="example-sentence" class="sentence" lang="en"></p>
+        <div id="example-options" class="options" lang="en"></div>
+        <p id="example-status" class="note" role="status">Escolha uma palavra para completar a frase.</p>
+      </div>
+    </section>
+
+    <!-- 2. Teste -->
+    <section id="screen-test" class="test" hidden>
+      <header>
+        <p class="position"><span id="position"></span> <span id="total" class="note"></span></p>
+        <p id="skill" class="skill-name"></p>
+        <div id="sheet" class="sheet" role="progressbar" aria-label="Progresso do teste" aria-valuemin="1"></div>
+        <button type="button" id="quit" class="link">Sair do teste</button>
+      </header>
+
+      <form id="question-form" autocomplete="off">
+        <p id="instruction" class="instruction" tabindex="-1"></p>
+
+        <div id="player" class="player" hidden>
+          <button type="button" id="play" class="button"></button>
+          <fieldset class="speed">
+            <legend class="sr-only">Velocidade do áudio</legend>
+            <label class="check"><input type="radio" name="speed" value="1" checked>Normal (1.0x)</label>
+            <label class="check"><input type="radio" name="speed" value="0.8">Devagar (0.8x)</label>
+          </fieldset>
+          <p id="player-status" class="note" role="status"></p>
+        </div>
+
+        <p id="passage" class="passage" lang="en" hidden></p>
+        <p id="prompt" class="sentence" lang="en"></p>
+        <p id="hint" class="note" hidden></p>
+        <div id="options" class="options" role="radiogroup" lang="en"></div>
+
+        <div class="doubts">
+          <label class="check"><input type="checkbox" id="dont-know"> Não sei</label>
+          <label class="check"><input type="checkbox" id="unsure"> Respondi, mas estou em dúvida</label>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="back" class="button outline">Voltar</button>
+          <button type="submit" id="next" class="button"></button>
+          <button type="button" id="to-check" class="link">Conferir respostas</button>
+          <p id="keys" class="note keys">Teclado: A a D para escolher, Enter para avançar</p>
+        </div>
+      </form>
+    </section>
+
+    <!-- 3. Conferência antes de finalizar -->
+    <section id="screen-check" class="check-screen" hidden>
+      <h1 tabindex="-1" id="check-title"></h1>
+      <p id="check-text" class="lead"></p>
+      <div id="check-list" class="check-list"></div>
+      <p class="note">Toque em um número para abrir a questão.</p>
+      <div class="actions">
+        <button type="button" id="go-missing" class="button"></button>
+        <button type="button" id="finish" class="button">Finalizar teste</button>
+      </div>
+    </section>
+
+    <!-- 4. Resultado -->
+    <section id="screen-result" class="result" hidden>
+      <h1 tabindex="-1" class="verdict" lang="en">Your English level is <span id="result-level" class="gap"></span>.</h1>
+      <p id="result-description" class="lead"></p>
+      <p id="result-summary"></p>
+
+      <h2>Nível em cada habilidade</h2>
+      <div id="chart" class="chart"></div>
+      <p class="note">
+        O ponto é a estimativa e a faixa é a margem de erro. Cada habilidade teve
+        poucas questões, por isso a faixa é larga.
+      </p>
+
+      <h2>Onde você tende a errar</h2>
+      <p id="patterns-intro"></p>
+      <ol id="patterns" class="patterns"></ol>
+      <p id="patterns-once" class="note"></p>
+
+      <div id="signals-box" hidden>
+        <h2>O que suas respostas mostram</h2>
+        <dl id="signals" class="signals"></dl>
+      </div>
+
+      <div id="study" hidden>
+        <h2>O que estudar primeiro</h2>
+        <ul id="study-list"></ul>
+      </div>
+
+      <details id="review-box">
+        <summary>Ver a correção</summary>
+        <label class="check" id="only-wrong-label">
+          <input type="checkbox" id="only-wrong"> Mostrar só as que errei
+        </label>
+        <ol id="review" class="review"></ol>
+      </details>
+
+      <p class="report"><button type="button" id="copy" class="button outline">Copiar relatório para o professor</button></p>
+      <p id="locked" class="note">Teste finalizado. As respostas não podem mais ser alteradas.</p>
+      <button type="button" id="restart" class="button" hidden>Fazer outro teste</button>
+    </section>
+  </main>
+
+  <dialog id="quit-dialog" aria-labelledby="quit-title">
+    <form method="dialog">
+      <h2 id="quit-title">Sair do teste?</h2>
+      <p>Suas respostas serão descartadas.</p>
+      <button class="button" value="stay">Continuar o teste</button>
+      <button class="link" value="quit">Sair</button>
+    </form>
+  </dialog>
+  <noscript>Ative o JavaScript do navegador para fazer o teste.</noscript>
+</body>
+</html>
